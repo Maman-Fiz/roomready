@@ -98,6 +98,27 @@ Optional longer build sessions may be used when the learner wants to continue.
 
 Progress is based on demonstrated understanding, not time spent.
 
+JavaScript remains the primary programming language at this stage. Additional technologies are introduced only when relevant to the appropriate phase. Week allocations are indicative; demonstrated introductory practical competence, rather than specialist mastery or rigid deadlines, guides progression. Curriculum enhancements do not reset completed learning or interrupt the current lesson sequence.
+
+## AI-Assisted Software Engineering
+
+AI tools may be used throughout the programme to support learning, software development, debugging, testing, research and technical documentation.
+
+The learner must progressively develop the ability to:
+
+- Provide clear technical requirements to AI tools.
+- Independently understand and explain generated code.
+- Review generated code for correctness, maintainability and security.
+- Identify and correct errors.
+- Write and execute appropriate tests.
+- Validate AI-generated technical recommendations against reliable evidence.
+- Recognise when AI-generated solutions are unsuitable.
+- Protect sensitive information, credentials and operational data when using AI tools.
+
+AI assistance must accelerate the development of independent technical capability rather than substitute for it.
+
+Progress will continue to be measured through demonstrated understanding, implementation, debugging, testing and explanation.
+
 ---
 
 # Phase 0 — Development Environment
@@ -153,10 +174,13 @@ Learn:
 - array methods
 - errors
 - debugging
+- unit testing of functions and return values
+- identifying and testing edge cases
+- comparing expected and actual results and debugging failed tests
 
 Build:
 
-Room readiness rules and reports.
+Room readiness rules and reports. Refactor the readiness logic into a reusable function and automate tests for all conditions satisfied, incomplete cleaning, critical maintenance issues, an unmade bed and multiple failed conditions.
 
 Example problem:
 
@@ -164,7 +188,7 @@ A room has completed cleaning and inspection but has a blocking repair. Determin
 
 Evidence:
 
-The learner can write and explain JavaScript that makes operational decisions using structured data.
+The learner can write and explain JavaScript that makes operational decisions using structured data. The learner can independently test and debug these functions.
 
 ---
 
@@ -244,6 +268,9 @@ Learn:
 - responses
 - API testing
 - asynchronous programming basics
+- API authentication and authenticated requests
+- webhook fundamentals
+- common integration patterns and handling integration failures
 
 Build example endpoints such as:
 
@@ -257,9 +284,11 @@ POST /defects
 
 PATCH /rooms/214
 
+Connect RoomReady to an external or simulated maintenance management system to exchange defect information and receive status updates.
+
 Evidence:
 
-The learner can explain and build a basic API connecting an application to data and business logic.
+The learner can explain and build a basic API connecting an application to data and business logic. Demonstrate an authenticated integration with validation, error handling and documented tests.
 
 Review current job vacancies again at approximately Week 12.
 
@@ -280,6 +309,11 @@ Learn:
 - system design
 - testing
 - technical documentation
+- behaviour-driven development (BDD) using Given–When–Then
+- testable acceptance criteria and requirements-to-test traceability
+- risk-based testing
+- regression testing
+- defect analysis
 
 Example user story:
 
@@ -287,13 +321,15 @@ Example user story:
 
 Build:
 
-Translate a messy operational problem into requirements and working RoomReady functionality.
+Translate a messy operational problem into requirements and working RoomReady functionality. For example, given an unresolved critical defect, when a manager attempts to mark a room Ready, then the system prevents the status change.
 
 Evidence:
 
 Produce a portfolio case study showing:
 
 problem → requirements → design → implementation → testing
+
+Include acceptance criteria, automated tests, risk assessment and defect analysis.
 
 Begin assessing whether applications for suitable technical roles are already justified.
 
@@ -311,16 +347,19 @@ Learn:
 - webhooks
 - integrations
 - basic Power Automate / Power Platform concepts where useful
+- cloud-based automation and enterprise system integration
+- asynchronous processing and event-driven architecture
+- integration reliability and failure handling
 
 Build:
 
 Example rule:
 
-IF an arrival is within 24 hours AND a blocking repair exists THEN flag HIGH RISK and create an action.
+IF an arrival is within 24 hours AND a blocking repair exists THEN flag HIGH RISK and create an action. Apply webhook concepts from Phase 4: receive a maintenance event, evaluate readiness and arrival risk, and generate an action or notification.
 
 Evidence:
 
-A working automated operational workflow.
+A working automated operational workflow. Demonstrate integration between systems and appropriate failure handling.
 
 ---
 
@@ -341,10 +380,15 @@ Learn:
 - hallucination
 - guardrails
 - appropriate versus inappropriate use of AI
+- AI evaluation datasets and task-appropriate accuracy metrics
+- hallucination detection and grounding checks
+- structured output validation
+- AI failure analysis and regression testing
+- comparing AI performance following changes
 
 Build:
 
-AI-assisted operational summaries and procedure/policy retrieval.
+AI-assisted operational summaries and procedure/policy retrieval. Evaluate policy answers for accuracy, grounding, hallucinations, output format, reliability and regression.
 
 Important principle:
 
@@ -352,7 +396,7 @@ Known deterministic business rules should not automatically be delegated to an L
 
 Evidence:
 
-A functioning AI-enabled business application whose design choices the learner can explain and defend.
+A functioning AI-enabled business application whose design choices the learner can explain and defend. Include an evaluation dataset, documented metrics, test results and evidence of improvements.
 
 ---
 
@@ -374,14 +418,19 @@ Learn:
 - IDOR / broken access control
 - Burp Suite
 - introductory offensive web security testing
+- threat modelling and secure-by-design engineering
+- OWASP Top 10 for web applications and OWASP API Security Top 10
+- OWASP security guidance for LLM applications and agentic AI
+- adversarial AI testing, prompt injection and data leakage
+- AI guardrails, agent permissions and security boundaries
 
 Build:
 
-Introduce roles such as Manager and Cleaner and test whether users can access actions or information they should not.
+Introduce roles such as Manager and Cleaner and test whether users can access actions or information they should not. Assess conventional and AI-specific vulnerabilities, including restricted data exposure, malicious instructions, unauthorised agent actions and guardrail effectiveness.
 
 Evidence:
 
-Document vulnerabilities found in RoomReady, demonstrate testing and implement fixes.
+Document vulnerabilities found in RoomReady, demonstrate testing and implement fixes. Include a threat model, security test results, mitigations and evidence of retesting.
 
 Use this phase to assess whether application security is an area the learner genuinely enjoys.
 
@@ -403,10 +452,15 @@ Learn:
 - pull requests
 - code review
 - professional technical documentation
+- automated browser, integration and performance testing
+- automated testing within CI/CD pipelines
+- cloud deployment, containerisation and infrastructure fundamentals
+- application monitoring alongside logging
+- security architecture documentation, technical assurance and evidence-based architectural decisions
 
 Produce:
 
-A polished RoomReady portfolio case study and repository.
+A polished RoomReady portfolio case study and repository. Include a working deployed application, architecture and deployment documentation, automated test suite, CI/CD pipeline, performance results, security assessment, AI evaluation report, architectural decision records, and logging and monitoring evidence.
 
 The learner should be capable of explaining:
 
