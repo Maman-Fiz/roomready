@@ -61,4 +61,8 @@ Without looking up the answers:
 
 ## Next
 
-Lesson 1B — Local development environment: terminal, VS Code and connecting the local RoomReady project to GitHub.
+Finish the Phase 1 documentation, then begin Phase 2 — Web Fundamentals.
+
+## 29 December 2026 — Phase 1 milestone
+
+I completed all 15 JavaScript foundations assessment questions. I connected five automated tests to the readiness function RoomReady uses. When I deliberately removed the bed-making rule, one test failed. I restored the rule, and all five tests passed. The application changes are on GitHub in commit `0154065`.
