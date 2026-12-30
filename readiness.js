@@ -12,4 +12,6 @@ function checkRoomReadiness(cleaningStatus, criticalMaintenanceIssue, bedIsMade)
 
 }
 
-module.exports = checkRoomReadiness;
+if (typeof module !== "undefined") {
+    module.exports = checkRoomReadiness;
+}

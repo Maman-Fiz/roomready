@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="utf-8">
+    <title>RoomReady Demo</title>
+</head>
+
+<body>
+    <h1>RoomReady</h1>
+    <p>Check whether a room is ready for a resident.</p>
+
+    <label>
+        <input type="checkbox" id="cleaning-complete">
+        Cleaning is complete
+    </label>
+
+    <label>
+        <input type="checkbox" id="bed-made">
+        The bed is made
+    </label>
+
+    <label>
+        <input type="checkbox" id="critical-issue">
+        There is a critical maintenance issue
+    </label>
+
+    <p><button id="check-room" type="button">Check room readiness</button></p>
+    <p id="room-status">Room status: Waiting for check</p>
+
+    <script src="readiness.js"></script>
+    <script>
+        const button = document.getElementById("check-room");
+        const status = document.getElementById("room-status");
+
+        button.addEventListener("click", () => {
+            const cleaningComplete = document.getElementById("cleaning-complete").checked;
+            const bedIsMade = document.getElementById("bed-made").checked;
+            const criticalMaintenanceIssue = document.getElementById("critical-issue").checked;
+
+            let cleaningStatus;
+
+            if (cleaningComplete === true) {
+                cleaningStatus = "Completed";
+            } else {
+                cleaningStatus = "Pending";
+            }
+            const roomStatus = checkRoomReadiness(
+                cleaningStatus,
+                criticalMaintenanceIssue,
+                bedIsMade
+            );
+
+            status.textContent = `Room status: ${roomStatus}`;
+        });
+    </script>
+</body>
+
+</html>
