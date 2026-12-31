@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30px;
+}
+label {
+    display: block;
+    margin-bottom: 12px;
+}
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#room-status {
+    font-size: 20px;
+    font-weight: bold;
+}
+.ready {
+    color: green;
+}
+
+.not-ready {
+    color: red;
+}

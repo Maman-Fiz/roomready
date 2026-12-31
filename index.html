@@ -4,6 +4,7 @@
 <head>
     <meta charset="utf-8">
     <title>RoomReady Demo</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -52,7 +53,15 @@
             );
 
             status.textContent = `Room status: ${roomStatus}`;
-        });
+      
+
+        if (roomStatus === "Ready") {
+            status.className = "ready";
+        } else {
+            status.className = "not-ready";
+        }
+
+          });
     </script>
 </body>
 
